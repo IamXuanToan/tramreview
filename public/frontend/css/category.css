@@ -1,0 +1,31 @@
+#category .category-header .category-title {
+    font-size: 2em;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
+
+#category .category-header a{
+    color: black;
+    transition: all 0.2s ease-in-out;
+}
+
+#category .category-header a:hover{
+    color: #00aff3;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+    #category .category-header .category-title{
+        font-size: 1.5em;
+    }
+}
+
+@media (max-width: 450px) {
+    #category .category-header .category-title{
+        font-size: 1.2em;
+    }
+}

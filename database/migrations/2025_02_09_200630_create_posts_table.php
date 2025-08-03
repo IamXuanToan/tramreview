@@ -1,0 +1,38 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration {
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('posts', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('admin_id')->constrained('admins')->onDelete('cascade');
+            $table->foreignId('category_id')->constrained('categories')->onDelete('cascade');
+            $table->string('title');
+            $table->string('slug')->unique();
+            $table->longText('content');
+            $table->integer('views_count')->default(0);
+            $table->string('thumbnail')->nullable();
+            $table->string('meta_description')->nullable();
+            $table->text('short_description')->nullable();// Thêm cột mới
+            $table->enum('status', ['draft', 'pending', 'scheduled', 'public', 'archived'])->default('draft');
+            $table->timestamp('check_at')->nullable()->default(now());
+            $table->timestamp('scheduled_at')->nullable();
+            $table->timestamps();
+            $table->softDeletes(); // Soft Delete
+        });
+    }
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('posts');
+    }
+};

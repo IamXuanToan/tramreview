@@ -1,0 +1,67 @@
+/* Định dạng form */
+#form article {
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out;
+}
+
+.title-form {
+    font-size: 2rem;
+}
+
+/* Hover form */
+#form article:hover {
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Định dạng input */
+#form .form-control {
+    border-radius: 6px;
+    padding: 14px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    transition: border 0.3s ease-in-out;
+}
+
+/* Hover input */
+#form .form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+}
+
+/* Nút đăng nhập */
+.btn {
+    font-size: 1rem;
+    /* font-weight: bold; */
+    /* padding: 12px; */
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out;
+}
+
+
+/* Hover hiệu ứng nền từ hai bên vào giữa */
+.btn-hover::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 0;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transition: width 0.4s ease, left 0.4s ease;
+    z-index: 0;
+}
+
+.btn-hover:hover::before {
+    width: 100%;
+    left: 0;
+}
+
+.btn-hover span {
+    position: relative;
+    z-index: 1;
+    color: white;
+}

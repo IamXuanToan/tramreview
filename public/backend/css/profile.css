@@ -1,0 +1,46 @@
+/* Khung chọn ảnh đại diện */
+#avatarContainer {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #007bff;
+    padding: 5px;
+}
+
+#avatarImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#fileInput {
+    display: none; /* Ẩn input file */
+}
+
+/* Tùy chỉnh popup */
+.cropper-container {
+    max-width: 100%;
+    height: auto;
+    overflow: hidden;
+    margin: auto;
+}
+
+.sweetalert2-content {
+    text-align: center;
+}
+
+/* Tùy chỉnh màu viền cho khung cắt */
+.cropper-view-box {
+    border-radius: 50%; /* Đảm bảo viền có hình tròn */
+}
+
+/* Tùy chỉnh màu nền cho phần cắt */
+.cropper-face {
+    background-color: rgba(0, 0, 0, 0.8); /* Màu nền sáng hơn */
+    left: 0;
+    top: 0;
+}
+

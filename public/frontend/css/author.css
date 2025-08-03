@@ -1,0 +1,64 @@
+/* Tạo hộp chứa thông tin tác giả */
+.author-info {
+    background: rgb(255, 255, 255);
+    border-color: #007bff !important;
+}
+
+/* Căn chỉnh thông tin tác giả */
+.author-avatar img {
+    border: 3px solid #007bff;
+    padding: 5px;
+}
+
+.author-fullname {
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* Khi hover, icon đổi màu để thu hút sự chú ý */
+.social-link {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-link:hover {
+    transform: scale(1.05); /* Phóng to nhẹ */
+    color: #007bff !important; /* Chuyển sang màu xanh dương */
+}
+
+.social-link i {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-link:hover i {
+    transform: scale(1.1); /* Icon phóng to hơn text một chút */
+}
+
+.slogan blockquote {
+    font-size: 3rem;
+}
+
+@media (max-width: 576px) {
+    .slogan blockquote {
+        font-size: 1rem;
+    }
+}
+
+
+@media (min-width: 576px) {
+    .slogan blockquote {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .slogan blockquote {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .slogan blockquote {
+        font-size: 1.5rem;
+    }
+}
+

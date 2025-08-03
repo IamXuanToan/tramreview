@@ -1,0 +1,130 @@
+
+/* Cấu trúc chung của nút */
+.btn-shopee,
+.btn-lazada,
+.btn-tiki,
+.btn-tiktok,
+.btn-web {
+    font-size: 1rem;
+    padding: 12px 30px; /* Tạo khoảng cách hai bên để không bị dính */
+    border: none;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    width: auto; /* Tự động điều chỉnh theo độ dài chữ */
+    max-width: 500px; /* Giữ giới hạn tối đa để không quá dài */
+    /* position: relative; */
+    margin: 10px auto;
+    transition: all 0.3s ease-in-out;
+    gap: 10px; /* Khoảng cách giữa logo và text */
+    background-color: #0056b3;
+    color: white; /* Màu chữ chung */
+    overflow: hidden;
+    white-space: nowrap; /* Ngăn chữ xuống dòng */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Bóng nhẹ */
+    z-index: 999;
+}
+
+/* Khi hover, nút nhô lên và đổi màu nền */
+.btn-shopee:hover,
+.btn-lazada:hover,
+.btn-tiki:hover,
+.btn-tiktok:hover,
+.btn-web:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3); /* Tăng bóng đổ khi hover */
+    background-color: #007bff; /* Làm sáng màu nền khi hover */
+}
+
+/* Thêm icon phía trước */
+.btn-shopee::before,
+.btn-lazada::before,
+.btn-tiki::before,
+.btn-tiktok::before {
+    content: "";
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+}
+
+/* Thêm icon phía trước */
+.btn-shopee::after,
+.btn-lazada::after,
+.btn-tiki::after,
+.btn-tiktok::after {
+    content: "";
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+}
+
+/* Logo từng sàn */
+/* .btn-shopee::before {
+    background-image: url("{{ public_path('storage/images/logo-shopee.png') }}");
+}
+
+.btn-shopee::after {
+    background-image: url("{{ public_path('storage/images/logo-shopee.png') }}");
+}
+
+.btn-lazada::before {
+    background-image: url("{{ public_path('storage/images/logo-lazada.png') }}");
+}
+
+.btn-lazada::after {
+    background-image: url("{{ public_path('storage/images/logo-lazada.png') }}");
+}
+
+.btn-tiki::before {
+    background-image: url("{{ public_path('storage/images/logo-tiki.png') }}");
+}
+
+.btn-tiki::after {
+    background-image: url("{{ public_path('storage/images/logo-tiki.png') }}");
+}
+
+.btn-tiktok::before {
+    background-image: url("{{ public_path('storage/images/logo-tiktok.png') }}");
+}
+
+.btn-tiktok::after {
+    background-image: url("{{ public_path('storage/images/logo-tiktok.png') }}");
+} */
+
+@media (max-width: 768px) {
+    .btn-shopee,
+    .btn-lazada,
+    .btn-tiki,
+    .btn-tiktok,
+    .btn-web {
+        font-size: 1rem;
+        padding: 6px 15px;
+        max-width: 300px;
+    }
+
+    /* Thêm icon phía trước */
+    .btn-shopee::before,
+    .btn-lazada::before,
+    .btn-tiki::before,
+    .btn-tiktok::before {
+        width: 15px;
+        height: 15px;
+    }
+
+    /* Thêm icon phía trước */
+    .btn-shopee::after,
+    .btn-lazada::after,
+    .btn-tiki::after,
+    .btn-tiktok::after {
+        width: 15px;
+        height: 15px;
+    }
+}

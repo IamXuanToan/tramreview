@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /storage/
+Disallow: /vendor/
+Disallow: /node_modules/
+Disallow: /routes/
+Disallow: /public/*
+Allow: /index.php
+
+Sitemap: http://tramreview.vn/sitemap.xml

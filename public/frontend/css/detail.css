@@ -1,0 +1,227 @@
+body {
+    overflow-x: hidden;
+}
+
+.post-actions .btn {
+    transition: color 0.3s ease-in-out;
+}
+
+.post-actions .btn:hover {
+    color: #0984e3 !important;
+}
+
+/* Chỉnh màu icon đồng bộ với chữ */
+.post-actions .btn i {
+    transition: color 0.3s ease-in-out;
+}
+
+/* Khi hover, icon cũng thay đổi màu */
+.post-actions .btn:hover i {
+    color: #0984e3;
+}
+.table-of-contents {
+    background: #f0f8ff;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+.table-of-contents h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+.table-of-contents ol {
+    list-style: none;
+    padding: 0;
+    padding-left: 20px;
+}
+
+.table-of-contents ol > li > a {
+    color: #0056b3;
+    font-weight: bold;
+}
+
+.table-of-contents ol li ol li a {
+    color: #0056b3 !important; /* Màu xanh */
+    font-weight: normal;
+}
+
+.table-of-contents ol li {
+    margin: 8px 0;
+}
+
+.table-of-contents ol li a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.table-of-contents ol li a:hover {
+    color: #0056b3;
+}
+/* POST-FOOTER */
+
+/* Tạo hộp chứa thông tin tác giả */
+.author-info {
+    background: rgb(255, 255, 255);
+    border-color: #007bff !important;
+}
+
+/* Căn chỉnh thông tin tác giả */
+.author-avatar img {
+    border: 3px solid #007bff;
+    padding: 5px;
+}
+
+.author-name {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.author-bio {
+    min-height: 112px;
+    text-align: justify;
+    display: block;
+}
+
+/* Màu mặc định cho link "Tìm hiểu thêm" */
+.author-read-more {
+    color: #007bff; /* Xanh đậm hơn một chút */
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Khi hover, làm sáng màu để nổi bật hơn */
+.author-read-more:hover {
+    color: #3399ff; /* Cam nổi bật khi hover */
+    transform: scale(1.05);
+    text-decoration: underline;
+}
+
+/* Màu mặc định cho icon mạng xã hội */
+.author-socials a i {
+    color: #666; /* Màu xám trung tính */
+    transition: all 0.3s ease-in-out;
+    display: inline-block;
+}
+
+/* Khi hover, icon đổi màu để thu hút sự chú ý */
+.author-socials a:hover i {
+    color: #007bff; /* Cam nổi bật khi hover */
+    transform: scale(1.2); /* Phóng to nhẹ */
+}
+
+/* AUTHOR POST */
+
+.author .post-img-hover {
+    transition: all 0.2s ease-in-out;
+    /* cursor: pointer; */
+}
+
+.post-img-hover:hover {
+    transform: scale(1.05);
+}
+
+/* POST COMMENT */
+
+.post-comments .comments-title {
+    color: #0056b3;
+}
+
+.no-comments.no-data {
+    color: #0056b3;
+}
+
+.jquery-comments ul.navigation li.active,
+.jquery-comments ul.navigation li:hover {
+    color: #0056b3 !important;
+}
+
+.jquery-comments ul.navigation li {
+    color: black !important;
+}
+
+#comment-count {
+    color: #ff5722; /* Màu cam giúp gây chú ý */
+}
+
+.jquery-comments .textarea-wrapper .close {
+    height: 1em !important;
+}
+
+/* Bọc TOC trong container để kiểm soát vị trí */
+.toc-container {
+    position: sticky;
+    top: 10px; /* Điều chỉnh khoảng cách từ trên xuống */
+    overflow-y: auto; /* Cho phép cuộn nếu nội dung dài */
+}
+
+#toc-container-responsive {
+    display: none;
+    position: fixed;
+    bottom: 50px;
+    right: 10px;
+    cursor: pointer;
+}
+
+#toc-small-popup {
+    display: none;
+}
+
+#toc-small-popup {
+    position: fixed;
+    bottom: -30px;
+    right: 0px;
+    width: 100%;
+    overflow-y: auto;
+    -ms-overflow-style: none; /* Ẩn scrollbar trên IE và Edge */
+    scrollbar-width: none; /* Ẩn scrollbar trên Firefox */
+    z-index: 9999;
+}
+
+.table-of-contents-header {
+    position: sticky;
+    top: 0;
+    z-index: 10000;
+    background-color: #f0f8ff;
+}
+
+.toc-small-popup-close {
+    color: #007bff;
+    font-size: 30px;
+}
+
+#toc-container-responsive .table-of-contents {
+    border: none;
+}
+
+#toc-small-popup::-webkit-scrollbar {
+    display: none; /* Ẩn scrollbar trên Chrome, Safari */
+}
+
+#toggle-toc-small-open {
+    color: #007bff;
+    background: #f0f8ff;
+    border: 1px solid #007bff;
+    padding: 0px 5px;
+    border-radius: 5px;
+    font-size: 30px;
+}
+
+/* Fix phần tiêu đề tránh bị co giãn */
+.toc-small-popup-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .author-bio {
+        height: auto;
+    }
+}
